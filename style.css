@@ -1,0 +1,49 @@
+.aa3{
+    border-right: 10px solid black;
+    border-top: 10px solid blue;
+    border-bottom: 10px solid red;
+    border-radius:100% ;
+    margin-right: 300px;
+}
+
+.aa5{
+    border-left: 10px solid red;
+    border-right: 10px solid yellow;
+    border-bottom: 10px solid blue;
+    border-top: 10px solid green;
+    border-radius: 100%;
+    margin-right:200px ;
+}
+.aa4{
+    border-right: 10px solid blue;
+    border-left: 10px solid green;
+    border-bottom: 10px solid yellow;
+    border-top: 10px solid red;
+    border-radius: 100%;
+    margin-right:400px;
+    
+    
+}
+.pp2{
+    margin-left: 30%;
+    margin-top: 10%;
+    background: 30px  red;
+    border-top: 10px solid green;
+    border-left: 10px solid red;
+    border-right: 10px solid yellow;
+    border-bottom: 10px solid blue;
+    
+    margin-left: 800px;
+    margin-top: 30px;
+    margin-left: 30px;
+    margin-right: 1500px;
+ 
+
+}
+.pp1{
+    border: 10px double blue;
+    background: 10px red;
+    margin-right: 100px;
+    margin-left: 10px;
+    margin-top: 1000px;
+}
